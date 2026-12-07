@@ -9,7 +9,8 @@ Statik bir site: derleme yok, bağımlılık yok. Tek dosya (`index.html`), veri
 
 ```
 index.html          sayfa (HTML + CSS + JS)
-favicon.svg         site logosu (imza), açık modda siyah, koyu modda beyaz; apple-touch-icon.png, icon-192.png, icon-512.png koyu zeminli PNG halleri
+favicon.svg         site logosu (imza): açık temada koyu zeminli, koyu temada açık zeminli (otomatik)
+icon-dark.svg, icon-light.svg, *.png   sabit logo dosyaları (koyu ve açık zeminli; ana ekran simgesi için)
 data/entries.json   yorumlar
 data/wishes.json    sıradaki duraklar
 photos/             yorum fotoğrafları
